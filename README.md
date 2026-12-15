@@ -48,7 +48,7 @@
 
 <img src="https://streak-stats.demolab.com/?user=CozyOct1&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CozyOct1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CozyOct1&theme=tokyonight" width="100%" alt="Profile details" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CozyOct1/CozyOct1/output/snake-dark.svg" />
