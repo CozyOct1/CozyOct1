@@ -39,6 +39,19 @@
 | **[小牛火锅点餐](https://github.com/CozyOct1/cozy-hotpot-ordering-miniprogram)** | 面向单门店的微信扫码点餐与桌账管理小程序，同桌顾客共享桌账。 |
 | **[Cozy Resume](https://github.com/CozyOct1/cozy_resume)** | 把 Markdown 简历和 CSS 样式转换成 PDF 的本地工具，支持中文字体嵌入。 |
 
+## 最近更新
+
+<!-- RECENT-REPOS:START -->
+| 仓库 | 语言 | 最近更新 |
+| --- | --- | --- |
+| **[cozy-hotpot-ordering-miniprogram](https://github.com/CozyOct1/cozy-hotpot-ordering-miniprogram)** | JavaScript | 2026-12-15 |
+| **[cozy-newtab](https://github.com/CozyOct1/cozy-newtab)** | JavaScript | 2026-12-15 |
+| **[cozyweb-blog](https://github.com/CozyOct1/cozyweb-blog)** | PHP | 2026-12-15 |
+| **[cozyweb-logs](https://github.com/CozyOct1/cozyweb-logs)** | Go | 2026-12-15 |
+| **[cozyweb-home](https://github.com/CozyOct1/cozyweb-home)** | JavaScript | 2026-12-15 |
+| **[cozyweb-status](https://github.com/CozyOct1/cozyweb-status)** | JavaScript | 2026-12-15 |
+<!-- RECENT-REPOS:END -->
+
 ## GitHub 数据
 
 <div align="center">
