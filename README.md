@@ -44,12 +44,12 @@
 <!-- RECENT-REPOS:START -->
 | 仓库 | 语言 | 最近更新 |
 | --- | --- | --- |
-| **[cozy-hotpot-ordering-miniprogram](https://github.com/CozyOct1/cozy-hotpot-ordering-miniprogram)** | JavaScript | 2026-12-15 |
+| **[cozyweb-cozyai](https://github.com/CozyOct1/cozyweb-cozyai)** | JavaScript | 2026-12-20 |
+| **[cozy-star-shooter](https://github.com/CozyOct1/cozy-star-shooter)** | GDScript | 2026-12-20 |
+| **[cozy-hotpot-ordering-miniprogram](https://github.com/CozyOct1/cozy-hotpot-ordering-miniprogram)** | JavaScript | 2026-12-18 |
+| **[cozyweb-rss](https://github.com/CozyOct1/cozyweb-rss)** | Go | 2026-12-16 |
+| **[cozyweb-prompt-library](https://github.com/CozyOct1/cozyweb-prompt-library)** | JavaScript | 2026-12-15 |
 | **[cozy-newtab](https://github.com/CozyOct1/cozy-newtab)** | JavaScript | 2026-12-15 |
-| **[cozyweb-blog](https://github.com/CozyOct1/cozyweb-blog)** | PHP | 2026-12-15 |
-| **[cozyweb-logs](https://github.com/CozyOct1/cozyweb-logs)** | Go | 2026-12-15 |
-| **[cozyweb-home](https://github.com/CozyOct1/cozyweb-home)** | JavaScript | 2026-12-15 |
-| **[cozyweb-status](https://github.com/CozyOct1/cozyweb-status)** | JavaScript | 2026-12-15 |
 <!-- RECENT-REPOS:END -->
 
 ## GitHub 数据
