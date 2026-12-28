@@ -44,7 +44,7 @@
 <!-- RECENT-REPOS:START -->
 | 仓库 | 语言 | 最近更新 |
 | --- | --- | --- |
-| **[cozyweb-cozyai](https://github.com/CozyOct1/cozyweb-cozyai)** | JavaScript | 2026-12-20 |
+| **[cozyweb-cozyai](https://github.com/CozyOct1/cozyweb-cozyai)** | JavaScript | 2026-12-27 |
 | **[cozy-star-shooter](https://github.com/CozyOct1/cozy-star-shooter)** | GDScript | 2026-12-20 |
 | **[cozy-hotpot-ordering-miniprogram](https://github.com/CozyOct1/cozy-hotpot-ordering-miniprogram)** | JavaScript | 2026-12-18 |
 | **[cozyweb-rss](https://github.com/CozyOct1/cozyweb-rss)** | Go | 2026-12-16 |
